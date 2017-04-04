@@ -10,7 +10,7 @@
 <dependency>
     <groupId>org.openbase.bco</groupId>
     <artifactId>eveson</artifactId>
-    <version>[1.1,1.2-SNAPSHOT)</version>
+    <version>[1.0,1.1-SNAPSHOT)</version>
 </dependency>
 ```
 
