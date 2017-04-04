@@ -1,6 +1,6 @@
 # Eveson
 
-![Logo](https://github.com/openbase/bco.evesony/blob/master/res/images/EvesonLogo.png)
+![Logo](https://github.com/openbase/bco.eveson/blob/master/res/images/EvesonLogo.jpg)
 
 [![Build Status](https://travis-ci.org/openbase/bco.eveson.svg?branch=master)](https://travis-ci.org/openbase/bco.eveson?branch=master)
 [![Build Status](https://travis-ci.org/openbase/bco.eveson.svg?branch=latest-stable)](https://travis-ci.org/openbase/bco.eveson?branch=latest-stable)
