@@ -23,6 +23,6 @@
 
 ### Contribution
 * Feel free to report [new Issues](https://github.com/openbase/bco.eveson/issues/new)!
-* If you are developer and you want to contribute to eveson
+* If you are a developer and you want to contribute to eveson
     * Fork eveson, apply your features or fixes and create pull requests.
     * For long term contribution just apply for an openbase membership via support@openbase.org
